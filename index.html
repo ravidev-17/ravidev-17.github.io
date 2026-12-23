@@ -1,0 +1,610 @@
+
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Varamganti Ravikumar — Computer Science Engineer & Software Developer</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Plus Jakarta Sans for clean typography & Caveat for handwriting accents -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                        hand: ['"Caveat"', 'cursive'],
+                    },
+                    colors: {
+                        brand: {
+                            bg: '#0d0d0d',
+                            card: '#121212',
+                            cardHover: '#181818',
+                            border: '#222222',
+                            muted: '#888888',
+                            lightMuted: '#aaaaaa',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0d0d0d;
+            color: #ececec;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .handwritten {
+            font-family: 'Caveat', cursive;
+        }
+        /* Custom subtle scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0d0d0d;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #262626;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #333333;
+        }
+    </style>
+</head>
+<body class="bg-[#0d0d0d] text-[#e0e0e0] antialiased selection:bg-white selection:text-black">
+
+    <nav class="sticky top-0 z-50 bg-[#0d0d0d]/90 backdrop-blur-md border-b border-[#1a1a1a]">
+        <div class="max-w-3xl mx-auto px-5 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-2 text-white font-bold text-lg tracking-tight hover:opacity-80 transition-opacity">
+                <div class="w-8 h-8 rounded-lg bg-white text-black flex items-center justify-center font-black text-sm">
+                    VR
+                </div>
+                <span>Varamganti Ravikumar</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <div class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-400">
+                <a href="#about" class="hover:text-white transition-colors">About</a>
+                <a href="#skills" class="hover:text-white transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+                <a href="#learning" class="hover:text-white transition-colors">Learning</a>
+                <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="menu-btn" class="md:hidden text-slate-400 hover:text-white p-2 focus:outline-none">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#111111] border-b border-[#222] px-6 py-4 space-y-3 text-sm font-medium text-slate-300">
+            <a href="#about" class="block py-1 hover:text-white">About</a>
+            <a href="#skills" class="block py-1 hover:text-white">Skills</a>
+            <a href="#projects" class="block py-1 hover:text-white">Projects</a>
+            <a href="#learning" class="block py-1 hover:text-white">Learning</a>
+            <a href="#contact" class="block py-1 hover:text-white">Contact</a>
+        </div>
+    </nav>
+
+    <main class="max-w-3xl mx-auto px-5 pt-10 pb-20 space-y-16">
+
+        <section id="hero" class="pt-4 space-y-6">
+            
+            <!-- Availability Pill -->
+            <div class="relative inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#141414] border border-[#262626] text-xs font-medium text-slate-300">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span>Open to Computer Science Engineering & Internship roles</span>
+                <!-- Handwritten annotation -->
+                <span class="hidden sm:inline-block absolute left-full ml-3 top-[-6px] handwritten text-slate-500 text-base whitespace-nowrap">
+                    🪶 ready to build!
+                </span>
+            </div>
+
+            <!-- Main Headline -->
+            <div class="relative">
+                <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-[1.15]">
+                    Building smart, scalable applications that solve real problems.
+                </h1>
+            </div>
+
+            <!-- Subheading / Key tech arrow -->
+            <div class="flex items-center space-x-2 text-slate-400 font-mono text-xs sm:text-sm">
+                <i class="fas fa-arrow-left text-slate-500"></i>
+                <span>Python + React + SQL + Modern Web APIs</span>
+            </div>
+
+            <!-- Intro Bio Paragraph -->
+            <p class="text-base sm:text-lg text-slate-300 leading-relaxed font-normal pt-2">
+                Aspiring Software Developer and Computer Science Engineering student at <span class="text-white font-semibold">Anurag University, Hyderabad</span>. I build <span class="text-white font-semibold">full-stack web applications</span>, experiment with <span class="text-white font-semibold">OCR & machine learning tools</span>, and craft clean, efficient code with a goal of working at top tech firms like <span class="text-white font-semibold">Google</span>.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-4 pt-4">
+                
+<a href="resume.pdf" id="resume-btn"
+   download="resume.pdf"
+   class="px-6 py-3 bg-white hover:bg-slate-200 text-black font-semibold rounded-xl text-sm transition-all flex items-center space-x-2 shadow-md">
+    <span>Download Resume</span>
+    <i class="fas fa-arrow-down text-xs"></i>
+</a>
+
+
+                <a href="#projects" class="px-6 py-3 bg-[#121212] hover:bg-[#1a1a1a] text-white border border-[#262626] font-semibold rounded-xl text-sm transition-all flex items-center space-x-2">
+                    <span>See my projects</span>
+                    <i class="fas fa-arrow-right text-xs text-slate-400"></i>
+                </a>
+            </div>
+
+            <!-- Profile Badge Row -->
+            <div class="pt-6 border-t border-[#1a1a1a] flex flex-wrap items-center justify-between gap-4">
+                <div class="flex items-center space-x-3">
+                    <div class="w-11 h-11 rounded-full bg-slate-800 border border-[#333] flex items-center justify-center font-bold text-white text-base">
+                        VR
+                    </div>
+                    <div>
+                        <h2 class="text-sm font-bold text-white leading-tight">Varamganti Ravikumar</h2>
+                        <p class="text-xs text-slate-400">Computer Science Engineering · Hyderabad, India</p>
+                    </div>
+                </div>
+
+                <!-- Social Icon Buttons -->
+                <div class="flex items-center space-x-2">
+                    <a href="https://github.com" target="_blank" class="w-9 h-9 rounded-lg bg-[#141414] border border-[#222] hover:border-[#444] text-slate-300 hover:text-white flex items-center justify-center transition-colors" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="w-9 h-9 rounded-lg bg-[#141414] border border-[#222] hover:border-[#444] text-slate-300 hover:text-white flex items-center justify-center transition-colors" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:varamgantiravikumar@gmail.com" class="w-9 h-9 rounded-lg bg-[#141414] border border-[#222] hover:border-[#444] text-slate-300 hover:text-white flex items-center justify-center transition-colors" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+918639582054" class="w-9 h-9 rounded-lg bg-[#141414] border border-[#222] hover:border-[#444] text-slate-300 hover:text-white flex items-center justify-center transition-colors" title="Phone">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            
+            <div class="p-5 rounded-2xl bg-[#121212] border border-[#222] space-y-2 hover:border-[#333] transition-colors">
+                <span class="text-[10px] font-mono tracking-widest text-slate-500 uppercase font-semibold">EDUCATION (B.TECH)</span>
+                <h3 class="text-sm font-bold text-white">B.Tech  in CSE (2029)</h3>
+                <p class="text-xs text-slate-400">Anurag University, Hyderabad</p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-[#121212] border border-[#222] space-y-2 hover:border-[#333] transition-colors">
+                <span class="text-[10px] font-mono tracking-widest text-slate-500 uppercase font-semibold">DIPLOMA & TRAINING</span>
+                <h3 class="text-sm font-bold text-white">Diploma in CSE (2023–2026)</h3>
+                <p class="text-xs text-slate-400">Industrial Training at NSIC</p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-[#121212] border border-[#222] space-y-2 hover:border-[#333] transition-colors">
+                <span class="text-[10px] font-mono tracking-widest text-slate-500 uppercase font-semibold">CORE STACK</span>
+                <h3 class="text-sm font-bold text-white">Python · React · Flask · SQL</h3>
+                <p class="text-xs text-slate-400">Full-stack web & API development</p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-[#121212] border border-[#222] space-y-2 hover:border-[#333] transition-colors">
+                <span class="text-[10px] font-mono tracking-widest text-slate-500 uppercase font-semibold">CAREER GOAL</span>
+                <h3 class="text-sm font-bold text-white">Software Developer at Google</h3>
+                <p class="text-xs text-slate-400">Building scalable systems & AI workflows</p>
+            </div>
+
+        </section>
+
+        <section id="about" class="space-y-4 pt-4 border-t border-[#1a1a1a]">
+            
+            <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-[#141414] border border-[#222]">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                <span class="text-xs font-mono text-slate-400 uppercase tracking-wider">ABOUT ME</span>
+            </div>
+
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                Code-first. Tech-curious. Always building.
+            </h2>
+
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                I’m <span class="text-white font-bold">Varamganti Ravikumar</span>, a Computer Science Engineering student at Anurag University building real-world solutions that simplify user experiences and promote transparency.
+            </p>
+
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Having completed my Diploma in CSE (2023–2026) alongside hands-on Industrial Training at NSIC, my core toolkit revolves around <span class="text-white font-semibold">Python, JavaScript, React.js, HTML5/CSS3, Flask, SQL, MongoDB</span> and <span class="text-white font-semibold">C#</span>. I care deeply about <span class="text-white font-semibold">clean architecture, practical problem solving, and user-centric features</span>.
+            </p>
+
+            <!-- Highlight Quote Box -->
+            <div class="p-5 rounded-2xl bg-[#121212] border-l-2 border-white space-y-2 my-4">
+                <p class="text-sm sm:text-base italic text-slate-200">
+                    "Right now I'm most excited about building practical web tools — like <span class="text-white font-semibold">Medicost Finder</span>, which combines OCR text extraction and healthcare data comparison to bring transparency to hospital bills."
+                </p>
+            </div>
+        </section>
+
+        <section id="skills" class="space-y-6 pt-4 border-t border-[#1a1a1a]">
+            
+            <div class="flex items-center justify-between">
+                <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-[#141414] border border-[#222]">
+                    <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                    <span class="text-xs font-mono text-slate-400 uppercase tracking-wider">SKILLS & TOOLS</span>
+                </div>
+                <span class="handwritten text-slate-500 text-lg">Better code, brighter tomorrow ✨</span>
+            </div>
+
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                The tools I build with.
+            </h2>
+            <p class="text-sm text-slate-400">
+                A curated toolkit for full-stack web applications, database management, and software development.
+            </p>
+
+            <!-- Tech Badges Grid -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 pt-2">
+                
+                <div class="p-3.5 rounded-xl bg-[#121212] border border-[#222] flex items-center space-x-3 hover:border-[#3a3a3a] transition-all">
+                    <i class="fab fa-python text-xl text-yellow-400"></i>
+                    <span class="text-sm font-semibold text-white">Python</span>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-[#121212] border border-[#222] flex items-center space-x-3 hover:border-[#3a3a3a] transition-all">
+                    <i class="fab fa-java text-xl text-orange-500"></i>
+                    <span class="text-sm font-semibold text-white">Java</span>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-[#121212] border border-[#222] flex items-center space-x-3 hover:border-[#3a3a3a] transition-all">
+                    <i class="fab fa-js text-xl text-yellow-300"></i>
+                    <span class="text-sm font-semibold text-white">JavaScript</span>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-[#121212] border border-[#222] flex items-center space-x-3 hover:border-[#3a3a3a] transition-all">
+                    <i class="fab fa-html5 text-xl text-orange-500"></i>
+                    <span class="text-sm font-semibold text-white">HTML5 & CSS3</span>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-[#121212] border border-[#222] flex items-center space-x-3 hover:border-[#3a3a3a] transition-all">
+                    <i class="fas fa-flask text-xl text-slate-200"></i>
+                    <span class="text-sm font-semibold text-white">Flask</span>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-[#121212] border border-[#222] flex items-center space-x-3 hover:border-[#3a3a3a] transition-all">
+                    <i class="fas fa-database text-xl text-emerald-400"></i>
+                    <span class="text-sm font-semibold text-white">SQL & SQLite</span>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-[#121212] border border-[#222] flex items-center space-x-3 hover:border-[#3a3a3a] transition-all">
+                    <i class="fas fa-leaf text-xl text-emerald-500"></i>
+                    <span class="text-sm font-semibold text-white">MongoDB</span>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-[#121212] border border-[#222] flex items-center space-x-3 hover:border-[#3a3a3a] transition-all">
+                    <i class="fas fa-code text-xl text-purple-400"></i>
+                    <span class="text-sm font-semibold text-white">C# & .NET</span>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-[#121212] border border-[#222] flex items-center space-x-3 hover:border-[#3a3a3a] transition-all">
+                    <i class="fab fa-git-alt text-xl text-orange-600"></i>
+                    <span class="text-sm font-semibold text-white">Git & GitHub</span>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-[#121212] border border-[#222] flex items-center space-x-3 hover:border-[#3a3a3a] transition-all">
+                    <i class="fas fa-eye text-xl text-sky-400"></i>
+                    <span class="text-sm font-semibold text-white">OCR (Tesseract)</span>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="projects" class="space-y-6 pt-4 border-t border-[#1a1a1a]">
+            
+            <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-[#141414] border border-[#222]">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                <span class="text-xs font-mono text-slate-400 uppercase tracking-wider">PROJECTS</span>
+            </div>
+
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                Featured Work.
+            </h2>
+
+            <!-- Main Featured Project Card -->
+            <div class="p-6 rounded-2xl bg-[#121212] border border-[#222] space-y-5 hover:border-[#333] transition-all relative">
+                
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-xl bg-[#1e1e1e] border border-[#333] flex items-center justify-center text-white font-bold">
+                            <i class="fas fa-file-invoice-dollar text-slate-200"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-white">Medicost Finder</h3>
+                            <p class="text-xs text-slate-400">Medical Receipt Based Hospital Fee Checker</p>
+                        </div>
+                    </div>
+                    <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-medium border border-emerald-500/20">
+                        Featured
+                    </span>
+                </div>
+
+                <p class="text-sm text-slate-300 leading-relaxed">
+                    A web application designed to compare hospital treatment costs from uploaded medical receipts using OCR and a structured database — promoting cost transparency in healthcare charges.
+                </p>
+
+                <!-- Tags -->
+                <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-400">
+                    <span class="px-2.5 py-1 rounded-md bg-[#181818] border border-[#262626]">React.js</span>
+                    <span class="px-2.5 py-1 rounded-md bg-[#181818] border border-[#262626]">Python (Flask)</span>
+                    <span class="px-2.5 py-1 rounded-md bg-[#181818] border border-[#262626]">SQLite</span>
+                </div>
+
+                <!-- Action Links -->
+                <div class="pt-2 flex items-center space-x-4 text-xs font-semibold">
+                    <button id="open-modal-btn" class="px-4 py-2 bg-white text-black rounded-lg hover:bg-slate-200 transition-colors flex items-center space-x-2">
+                        <span>View Details</span>
+                        <i class="fas fa-arrow-right text-[10px]"></i>
+                    </button>
+                    <a href="https://github.com" target="_blank" class="text-slate-400 hover:text-white transition-colors flex items-center space-x-1.5">
+                        <i class="fab fa-github"></i>
+                        <span>Source Code</span>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Other Works List -->
+            <div class="p-6 rounded-2xl bg-[#121212] border border-[#222] space-y-4">
+                <h3 class="text-base font-bold text-white flex items-center space-x-2">
+                    <i class="fas fa-folder-open text-slate-400 text-sm"></i>
+                    <span>Other Works & Explorations</span>
+                </h3>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-300">
+                    <div class="p-3 rounded-xl bg-[#181818] border border-[#262626] flex items-center space-x-3">
+                        <i class="fas fa-check text-emerald-400 text-xs"></i>
+                        <span>Web Development Mini Projects</span>
+                    </div>
+                    <div class="p-3 rounded-xl bg-[#181818] border border-[#262626] flex items-center space-x-3">
+                        <i class="fas fa-check text-emerald-400 text-xs"></i>
+                        <span>Java & C# Programs</span>
+                    </div>
+                    <div class="p-3 rounded-xl bg-[#181818] border border-[#262626] flex items-center space-x-3">
+                        <i class="fas fa-check text-emerald-400 text-xs"></i>
+                        <span>Data Structures & Algorithms Practice</span>
+                    </div>
+                    <div class="p-3 rounded-xl bg-[#181818] border border-[#262626] flex items-center space-x-3">
+                        <i class="fas fa-check text-emerald-400 text-xs"></i>
+                        <span>Exploring AI & Generative AI Tools</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Learning & Certificates Section -->
+        <section id="learning" class="space-y-6 pt-4 border-t border-[#1a1a1a]">
+            
+            <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-[#141414] border border-[#222]">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                <span class="text-xs font-mono text-slate-400 uppercase tracking-wider">CONTINUOUS LEARNING & CERTIFICATES</span>
+            </div>
+
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                Continuous proof of continuous learning.
+            </h2>
+
+            <div class="space-y-3">
+                
+                <!-- Certificate 1: Cisco Computer Hardware Basics -->
+                <div class="p-5 rounded-2xl bg-[#121212] border border-[#222] hover:border-[#333] transition-colors relative flex items-start justify-between">
+                    <div class="space-y-2">
+                        <div class="w-8 h-8 rounded-lg bg-[#1a1a1a] border border-[#2a2a2a] flex items-center justify-center text-slate-300">
+                            <i class="fas fa-microchip text-xs text-sky-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-base font-bold text-white">Computer Hardware Basics</h3>
+                            <p class="text-xs text-slate-400">Cisco Networking Academy · Anurag University</p>
+                        </div>
+                    </div>
+                    <span class="text-xs font-mono text-slate-500">14 Oct 2026</span>
+                </div>
+
+                <!-- Certificate 2: Simplilearn What is Software Development -->
+                <div class="p-5 rounded-2xl bg-[#121212] border border-[#222] hover:border-[#333] transition-colors relative flex items-start justify-between">
+                    <div class="space-y-2">
+                        <div class="w-8 h-8 rounded-lg bg-[#1a1a1a] border border-[#2a2a2a] flex items-center justify-center text-slate-300">
+                            <i class="fas fa-laptop-code text-xs text-amber-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-base font-bold text-white">What is Software Development?</h3>
+                            <p class="text-xs text-slate-400">Simplilearn Skillup</p>
+                        </div>
+                    </div>
+                    <span class="text-xs font-mono text-slate-500">13 Oct 2026</span>
+                </div>
+
+                <!-- Certificate 3: MongoDB SQL to Document Model -->
+                <div class="p-5 rounded-2xl bg-[#121212] border border-[#222] hover:border-[#333] transition-colors relative flex items-start justify-between">
+                    <div class="space-y-2">
+                        <div class="w-8 h-8 rounded-lg bg-[#1a1a1a] border border-[#2a2a2a] flex items-center justify-center text-slate-300">
+                            <i class="fas fa-database text-xs text-emerald-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-base font-bold text-white">From Relational Model (SQL) to MongoDB's Document Model</h3>
+                            <p class="text-xs text-slate-400">MongoDB University</p>
+                        </div>
+                    </div>
+                    <span class="text-xs font-mono text-slate-500">09 Sep 2026</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="space-y-6 pt-4 border-t border-[#1a1a1a]">
+            
+            <div class="space-y-1">
+                <span class="text-[11px] font-mono tracking-widest text-slate-500 uppercase">MESSAGE</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">What are you building?</h2>
+                <p class="text-xs sm:text-sm text-slate-400">Feel free to drop a message regarding internships, project collaborations, or tech conversations.</p>
+            </div>
+
+            <!-- Form -->
+            <form id="contact-form" class="space-y-4">
+                <div>
+                    <textarea id="message-text" rows="3" required placeholder="Tell me about your project or opportunity..." class="w-full p-4 rounded-xl bg-[#121212] border border-[#222] focus:border-white focus:outline-none text-sm text-white placeholder-slate-600 resize-none transition-colors"></textarea>
+                </div>
+
+                <div class="flex items-center justify-between">
+                    <button type="submit" class="px-6 py-3 bg-white text-black font-semibold rounded-xl text-sm hover:bg-slate-200 transition-colors flex items-center space-x-2">
+                        <span>Send message</span>
+                        <i class="fas fa-arrow-right text-xs"></i>
+                    </button>
+                    <span id="form-feedback" class="text-xs text-emerald-400 hidden font-medium">Message sent successfully!</span>
+                </div>
+            </form>
+
+            <!-- Contact Information Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-6">
+                
+                <a href="mailto:varamgantiravikumar@gmail.com" class="p-4 rounded-2xl bg-[#121212] border border-[#222] hover:border-[#3a3a3a] transition-all flex items-center space-x-4">
+                    <div class="w-10 h-10 rounded-xl bg-[#1a1a1a] border border-[#2a2a2a] flex items-center justify-center text-slate-300">
+                        <i class="fas fa-envelope text-sm"></i>
+                    </div>
+                    <div class="overflow-hidden">
+                        <span class="text-[10px] font-mono text-slate-500 uppercase block">EMAIL</span>
+                        <span class="text-xs font-semibold text-white truncate block">varamgantiravikumar@gmail.com</span>
+                    </div>
+                </a>
+
+                <a href="tel:+918639582054" class="p-4 rounded-2xl bg-[#121212] border border-[#222] hover:border-[#3a3a3a] transition-all flex items-center space-x-4">
+                    <div class="w-10 h-10 rounded-xl bg-[#1a1a1a] border border-[#2a2a2a] flex items-center justify-center text-slate-300">
+                        <i class="fas fa-phone text-sm"></i>
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-mono text-slate-500 uppercase block">PHONE</span>
+                        <span class="text-xs font-semibold text-white block">+91 8639582054</span>
+                    </div>
+                </a>
+
+                <a href="https://github.com" target="_blank" class="p-4 rounded-2xl bg-[#121212] border border-[#222] hover:border-[#3a3a3a] transition-all flex items-center space-x-4">
+                    <div class="w-10 h-10 rounded-xl bg-[#1a1a1a] border border-[#2a2a2a] flex items-center justify-center text-slate-300">
+                        <i class="fab fa-github text-sm"></i>
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-mono text-slate-500 uppercase block">GITHUB</span>
+                        <span class="text-xs font-semibold text-white block">github.com/ravikumar</span>
+                    </div>
+                </a>
+
+                <div class="p-4 rounded-2xl bg-[#121212] border border-[#222] flex items-center space-x-4">
+                    <div class="w-10 h-10 rounded-xl bg-[#1a1a1a] border border-[#2a2a2a] flex items-center justify-center text-slate-300">
+                        <i class="fas fa-location-dot text-sm"></i>
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-mono text-slate-500 uppercase block">LOCATION</span>
+                        <span class="text-xs font-semibold text-white block">Hyderabad, India</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="border-t border-[#1a1a1a] py-8 bg-[#0d0d0d]">
+        <div class="max-w-3xl mx-auto px-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div>
+                <p class="text-xs text-slate-500">© 2026 Varamganti Ravikumar</p>
+                <p class="handwritten text-slate-400 text-base mt-0.5">Built with care. Shipped with intent.</p>
+            </div>
+
+            <!-- Scroll to Top Button -->
+            <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="w-9 h-9 rounded-xl bg-[#121212] border border-[#222] hover:border-[#444] text-slate-400 hover:text-white flex items-center justify-center transition-colors" title="Scroll to Top">
+                <i class="fas fa-arrow-up text-xs"></i>
+            </button>
+        </div>
+    </footer>
+
+    <!-- Project Deep Dive Modal -->
+    <div id="project-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="bg-[#121212] border border-[#262626] rounded-2xl max-w-lg w-full p-6 space-y-4 text-slate-300">
+            <div class="flex items-center justify-between border-b border-[#222] pb-3">
+                <h3 class="text-lg font-bold text-white">Medicost Finder — Deep Dive</h3>
+                <button id="close-modal-btn" class="text-slate-400 hover:text-white">
+                    <i class="fas fa-times text-lg"></i>
+                </button>
+            </div>
+
+            <div class="space-y-3 text-xs leading-relaxed">
+                <p>
+                    <strong class="text-white">Problem:</strong> Patients often face opaque medical pricing across different hospitals with minimal fee standardisation.
+                </p>
+                <p>
+                    <strong class="text-white">Solution:</strong> Users upload medical bill receipts which are scanned via OCR (Tesseract). Key treatment items, medicine costs, and consultation charges are automatically parsed and cross-referenced with regional hospital fee averages stored in a SQLite database.
+                </p>
+                <div class="p-3 bg-[#181818] rounded-xl border border-[#262626] space-y-1">
+                    <span class="text-slate-400 font-mono text-[10px] uppercase block">Tech Stack Used</span>
+                    <p class="text-white font-medium">React.js · Python (Flask) · Tesseract OCR · SQLite · Tailwind CSS</p>
+                </div>
+            </div>
+
+            <div class="pt-2 flex justify-end">
+                <button id="modal-ok-btn" class="px-4 py-2 bg-white text-black text-xs font-semibold rounded-lg hover:bg-slate-200">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Drawer Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (menuBtn) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Modal Logic for Project Deep Dive
+        const openModalBtn = document.getElementById('open-modal-btn');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+        const modalOkBtn = document.getElementById('modal-ok-btn');
+        const projectModal = document.getElementById('project-modal');
+
+        const openModal = () => projectModal && projectModal.classList.remove('hidden');
+        const closeModal = () => projectModal && projectModal.classList.add('hidden');
+
+        if (openModalBtn) openModalBtn.addEventListener('click', openModal);
+        if (closeModalBtn) closeModalBtn.addEventListener('click', closeModal);
+        if (modalOkBtn) modalOkBtn.addEventListener('click', closeModal);
+
+        // Contact Form Handling
+        const contactForm = document.getElementById('contact-form');
+        const formFeedback = document.getElementById('form-feedback');
+
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                if (formFeedback) formFeedback.classList.remove('hidden');
+                const msgInput = document.getElementById('message-text');
+                if (msgInput) msgInput.value = '';
+                setTimeout(() => {
+                    if (formFeedback) formFeedback.classList.add('hidden');
+                }, 4000);
+            });
+        }
+    </script>
+</body>
+</html>
